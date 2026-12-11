@@ -35,6 +35,12 @@ When the victim is a model, an agent, or a pipeline, some of the evidence is on 
 
 ---
 
+### 🔦 Side Project
+
+* **[Spotlight](https://github.com/depalmar/Spotlight)** - A job search tool that runs on your own computer and shows its reasoning. It scores postings against your profile with a breakdown of why, shows pay and recurring skill gaps across the postings you collect, and helps with résumés, cover letters and interview practice. Résumé tailoring never invents numbers or skills, and it stores your data on your machine. Source-available (PolyForm Strict), free for personal use.
+
+---
+
 ### 🎙️ Speaking & Community
 
 - **SANS DFIR Summit 2026, Arlington, VA** | Opening Keynote, October 16, 2026
